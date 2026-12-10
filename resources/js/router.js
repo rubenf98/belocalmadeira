@@ -32,6 +32,7 @@ import PainelBlog from "./components/dashboard/pages/Blog/Blog";
 import PainelNewsletter from "./components/dashboard/pages/Newsletter/Newsletter";
 import Store from "./components/pages/Store";
 import MultiDay from "./components/pages/MultiDay";
+import Partners from "./components/pages/Partners";
 
 export const history = createBrowserHistory();
 
@@ -42,6 +43,7 @@ function Router() {
                 <Routes>
                     <Route exact path="/multiday" element={<Layout><MultiDay /></Layout>} />
 
+                    <Route exact path="/partners" element={<Layout><Partners /></Layout>} />
                     <Route exact path="/store" element={<Layout><Store /></Layout>} />
                     <Route exact path="/blogs" element={<Layout><Blogs /></Layout>} />
                     <Route exact path="/blogs/:id" element={<Layout><Blog /></Layout>} />

@@ -288,7 +288,7 @@ function Navbar({ handleVisibility, language }) {
                 <Link to="/about">about</Link>
             </MenuItem>
             <MenuItem main>
-                <Link to="/store">store</Link>
+                <Link to="/partners">partners</Link>
             </MenuItem>
             <MenuItem main>
                 <Link to="/blogs">blog</Link>
@@ -309,7 +309,7 @@ function Navbar({ handleVisibility, language }) {
                     <NavbarLink to="/contact">
                         {text.links[1]} <div />
                     </NavbarLink>
-                    <NavbarLink to="/store">
+                    <NavbarLink to="/partners">
                         {text.links[8]} <div />
                     </NavbarLink>
                     <NavbarLink to="/blogs">
